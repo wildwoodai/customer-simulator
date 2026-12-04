@@ -1,0 +1,13 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local simulation outputs (if run inside this folder)
+customer-sim-*/
+customer-panel-*/
+screenshots/
+*.log
+node_modules/
